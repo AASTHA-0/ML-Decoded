@@ -1,16 +1,51 @@
-# React + Vite
+# 🤖 ML-Decoded
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+ML-Decoded is an interactive frontend web application designed to simplify Machine Learning concepts through an intuitive and engaging user experience. Built using React, the platform helps learners explore ML topics, algorithms, and workflows in a visually appealing manner without requiring complex technical setups.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* Interactive and beginner-friendly UI
+* Simplified explanations of Machine Learning concepts
+* Responsive design for seamless experience across devices
+* Clean navigation and modern user interface
+* Educational content focused on improving ML understanding
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* React.js
+* JavaScript (ES6+)
+* HTML5
+* CSS3
+* Vite
 
-## Expanding the ESLint configuration
+## 📚 Project Objective
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+The goal of ML-Decoded is to bridge the gap between complex Machine Learning theory and practical understanding by presenting concepts in a simple, accessible, and interactive format. The platform enables students and aspiring developers to learn ML fundamentals through a visually engaging learning environment.
+
+## 🎯 Key Highlights
+
+* Developed entirely as a frontend application using React.
+* Focused on enhancing user engagement through modern UI/UX design.
+* Structured educational content for easier comprehension of ML topics.
+* Responsive and scalable architecture for future feature expansion.
+
+## 📂 Installation
+
+```bash
+git clone <repository-url>
+cd ml-decoded
+npm install
+npm run dev
+```
+
+## 🌟 Future Enhancements
+
+* Interactive ML visualizations
+* Algorithm comparison modules
+* Learning progress tracking
+* Advanced educational resources and quizzes
+
+## 👩‍💻 Author
+
+Aastha Choudhary
+B.Tech Mathematics & Computing, NIT Hamirpur
